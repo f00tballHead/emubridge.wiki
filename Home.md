@@ -73,3 +73,7 @@ Example es_systems.xml config line for Saturn using RetroArch Yabause core:
 ```xml
 <command label="EmuBridge">%EMULATOR_EMUBRIDGE% %ACTION%=android.intent.action.VIEW %DATA%=%ROMPROVIDER% %EXTRA_TARGET_EMULATOR_PACKAGE%=com.retroarch %EXTRA_TARGET_EMULATOR_ACTIVITY%=com.retroarch.browser.retroactivity.RetroActivityFuture %EXTRA_CONFIGFILE%=/storage/emulated/0/Android/data/com.retroarch/files/retroarch.cfg %EXTRA_LIBRETRO%=yabause_libretro_android.so %EXTRA_ROM%=%ROM%</command>
 ```
+
+
+Example 'player' config for Daijiso:
+<img width="3040" height="1904" alt="Screenshot_20250717-204631" src="https://github.com/user-attachments/assets/cc4b8fb8-6aef-46c5-9fab-92276a38038e" />
